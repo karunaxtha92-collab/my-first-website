@@ -11,3 +11,4 @@ This is a simple and elegant website about the infamous magnolia flowers. It pro
 - Name: Karuna Shrestha
 - Roll Number: 25(twenty five)
 -This is my first website project created using HTML, CSS and JavaScript.
+This project also follows basic web security awareness practices.
